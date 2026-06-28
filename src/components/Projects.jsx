@@ -1,5 +1,6 @@
 import uogLmsImg from "../assets/UOG LMS.png";
 import emsImg from "../assets/EMS.jpg";
+import clmImg from "../assets/clm.jpg";
 
 
 const Projects = () => {
@@ -25,6 +26,17 @@ const Projects = () => {
       demoLink: "https://ems-2gho.onrender.com",
       clientGithub: "https://github.com/yitayalDev/EMS",
       serverGithub: "https://github.com/yitayalDev/server"
+    },
+    {
+      id: 3,
+      title: "CLM",
+      subtitle: "Computer Laboratory Management",
+      description: "A comprehensive computer laboratory management system for tracking lab resources, scheduling equipment, managing users, and streamlining lab operations.",
+      image: clmImg,
+      technologies: ["React", "Node.js", "MongoDB", "Tailwind CSS"],
+      demoLink: "https://github.com/yitayalDev/clm",
+      clientGithub: "https://github.com/yitayalDev/clm",
+      serverGithub: "https://github.com/yitayalDev/clm"
     }
 
   ];

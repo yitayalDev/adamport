@@ -65,9 +65,9 @@ const Contact = () => {
 
             <div className="space-y-6">
               {[
-                { label: "Email", value: "merawiyitu@gmail.com", icon: "fa-envelope", color: "blue" },
-                { label: "Phone", value: "0988011906", icon: "fa-phone", color: "cyan" },
-                { label: "Location", value: "Gondar, Ethiopia", icon: "fa-map-marker-alt", color: "indigo" }
+                { label: "Email", value: "adamtamrat20@gmail.com", icon: "fa-envelope", color: "blue" },
+                { label: "Phone", value: "0979791838", icon: "fa-phone", color: "cyan" },
+                { label: "Location", value: "Addis Ababa, Ethiopia", icon: "fa-map-marker-alt", color: "indigo" }
               ].map((info, index) => (
                 <div key={index} className="flex items-center gap-6 p-6 bg-white/5 rounded-2xl border border-white/5 hover:border-blue-500/30 transition-all group">
                   <div className={`w-12 h-12 rounded-xl bg-blue-500/10 flex items-center justify-center text-blue-400 group-hover:bg-blue-600 group-hover:text-white transition-all`}>

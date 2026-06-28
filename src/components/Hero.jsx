@@ -39,8 +39,7 @@ const Hero = () => {
             </h1>
 
             <p className="text-xl sm:text-2xl text-gray-400 leading-relaxed max-w-2xl font-medium">
-              Professional Frontend Developer specializing in building high-performance,
-              visually stunning web applications with Next.js and modern tech.
+              Full-stack developer passionate about creating seamless digital experiences across web and mobile platforms. I specialize in building high-performance applications with modern JavaScript frameworks for web, and Flutter, Java, and Kotlin for mobile development. Using VS Code and Android Studio, I deliver pixel-perfect, user-centric solutions that blend innovative design with robust engineering.
             </p>
 
             {/* Buttons */}
@@ -72,7 +71,7 @@ const Hero = () => {
               <div className="relative w-80 h-80 sm:w-96 sm:h-96 lg:w-[32rem] lg:h-[32rem] rounded-full overflow-hidden border-8 border-white/5 shadow-2xl p-2 bg-[#0f172a]">
                 <img
                   src={profileImage}
-                  alt="Yitayal"
+                  alt="Adam Tamrat"
                   className="w-full h-full rounded-full object-cover transition duration-700 group-hover:scale-110 grayscale-[10%] group-hover:grayscale-0"
                 />
                 {/* Visual Glare */}

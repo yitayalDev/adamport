@@ -29,7 +29,7 @@ const Navbar = () => {
             className="cursor-pointer group"
           >
             <h1 className="text-2xl font-black text-white tracking-tighter transition-all group-hover:text-blue-400">
-              YITAYAL<span className="text-blue-500">.</span>
+              ADAM TAMRAT<span className="text-blue-500">.</span>
             </h1>
           </div>
 

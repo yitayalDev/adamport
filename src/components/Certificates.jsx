@@ -1,60 +1,33 @@
 import React from 'react';
-import frontendLibCert from '../assets/frontendlib-freecodecamp-2025.pdf';
-import jsCert from '../assets/javascript-freecodecamp-2025.pdf';
-import webDesignCert from '../assets/webdesign-freecodecamp-2025.pdf';
-import softwareTestingCert from '../assets/softwaretesting-certificate-2025.pdf';
-import progFundamentalsCert from '../assets/programmingfundamentals-certificate-2025.pdf';
-import webDevBeginnersCert from '../assets/webdevelopment-beginners-certificate-2025.pdf';
+import kotlinCert from '../assets/adam-kotlin.pdf';
+import dataScienceCert from '../assets/adam-datascience.pdf';
+import aiCert from '../assets/adam-ai.pdf';
 
 const Certificates = () => {
     const certificates = [
         {
             id: 1,
-            name: "Front End Development Libraries",
-            issuer: "freeCodeCamp",
-            year: "2025",
-            file: frontendLibCert,
+            name: "Kotlin Programming",
+            issuer: "Professional Development",
+            year: "2026",
+            file: kotlinCert,
             color: "blue"
         },
         {
             id: 2,
-            name: "JavaScript Algorithms and Data Structures",
-            issuer: "freeCodeCamp",
-            year: "2025",
-            file: jsCert,
+            name: "Data Science",
+            issuer: "Professional Development",
+            year: "2026",
+            file: dataScienceCert,
             color: "cyan"
         },
         {
             id: 3,
-            name: "Responsive Web Design",
-            issuer: "freeCodeCamp",
-            year: "2025",
-            file: webDesignCert,
+            name: "Artificial Intelligence",
+            issuer: "Professional Development",
+            year: "2026",
+            file: aiCert,
             color: "indigo"
-        },
-        {
-            id: 4,
-            name: "Software Testing",
-            issuer: "Software Testing Institute",
-            year: "2025",
-            file: softwareTestingCert,
-            color: "purple"
-        },
-        {
-            id: 5,
-            name: "Programming Fundamentals",
-            issuer: "Programming Academy",
-            year: "2025",
-            file: progFundamentalsCert,
-            color: "blue"
-        },
-        {
-            id: 6,
-            name: "Web Development for Beginners",
-            issuer: "Web Dev Academy",
-            year: "2025",
-            file: webDevBeginnersCert,
-            color: "cyan"
         }
     ];
 

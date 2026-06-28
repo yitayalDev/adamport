@@ -26,7 +26,7 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
           <div className="footer-text text-center md:text-left">
             <p className="text-gray-300 text-sm md:text-base">
-              &copy; 2025 Yitayal - Frontend Developer. All rights reserved.
+              &copy; 2025 Adam Tamrat - Frontend Developer. All rights reserved.
             </p>
             <p className="text-gray-400 text-xs mt-1">
               Gondar, Ethiopia | 251988011906
